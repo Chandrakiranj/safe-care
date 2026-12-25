@@ -1,0 +1,27 @@
+__pycache__/
+*.pyc
+.pytest_cache/
+.venv/
+.DS_Store
+
+# data, results and figures
+data/medqa/
+results/
+figures/
+review/
+
+# documents: only code is tracked
+docs/
+*.md
+*.txt
+!requirements.txt
+*.pdf
+*.docx
+*.zip
+*.csv
+*.json
+
+# released analysis artifacts
+!artifacts/
+!artifacts/*.json
+_local/
