@@ -13,6 +13,7 @@ review/
 # documents: only code is tracked
 docs/
 *.md
+!README.md
 *.txt
 !requirements.txt
 *.pdf
